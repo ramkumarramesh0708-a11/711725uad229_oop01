@@ -4,3 +4,20 @@ class Book:
     # 3. give_back(self): put one copy back
     # 4. describe(self): return "Title by Author (N available)"
     pass
+class Book:
+    def __init__(self, title, author, copies=1):
+        self.title = title
+        self.author = author
+        self.copies = copies
+
+    def borrow(self):
+        if self.copies == 0:
+            return False
+        self.copies -= 1
+        return True
+
+    def give_back(self):
+        self.copies += 1
+
+    def describe(self):
+        return f"{self.title} by {self.author} ({self.copies} available)"
