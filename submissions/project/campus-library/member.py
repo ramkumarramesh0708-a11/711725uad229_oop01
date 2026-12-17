@@ -1,7 +1,7 @@
 class Member:
     def __init__(self, name, max_books=3):
         self.name = name
-        self.max_books = max_books   # goes through the setter
+        self.max_books = max_books
         self._books = []
 
     @property
